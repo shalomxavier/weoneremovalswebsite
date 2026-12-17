@@ -1,0 +1,36 @@
+.staging-review-banner,
+.staging-form-notice {
+    padding: 12px 20px;
+    background: #fff3cd;
+    color: #332701;
+    font: 15px/1.5 system-ui, sans-serif;
+    border-bottom: 2px solid #b88800;
+}
+
+.staging-review-banner {
+    position: relative;
+    z-index: 100;
+    text-align: center;
+}
+
+body > header.main-header {
+    top: var(--staging-banner-height, 0px);
+}
+
+.staging-form-notice {
+    margin-bottom: 16px;
+}
+
+.staging-disabled-form {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+}
+
+.staging-disabled-form button,
+.staging-disabled-form input,
+.staging-disabled-form textarea,
+.staging-disabled-form select {
+    cursor: not-allowed;
+}
